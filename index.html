@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Face Mask Detection Theory | Deep Learning</title>
+		<meta
+			name="description"
+			content="Theory-only static web page for Face Mask Detection using deep learning."
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Syne:wght@600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="bg-orb orb-a"></div>
+		<div class="bg-orb orb-b"></div>
+
+		<header class="site-header">
+			<div class="brand">MaskVision</div>
+			<nav>
+				<a href="#overview">Overview</a>
+				<a href="#pipeline">Pipeline</a>
+				<a href="#training">Training</a>
+				<a href="#metrics">Metrics</a>
+			</nav>
+		</header>
+
+		<main>
+			<section id="hero" class="hero reveal">
+				<p class="kicker">Deep Learning Theory Page</p>
+				<h1>Face Mask Detection</h1>
+				<p class="hero-text">
+					This static page explains the complete theory behind a Face Mask
+					Detection project: problem statement, data preparation, model design,
+					training strategy, and evaluation.
+				</p>
+				<div class="hero-chips">
+					<span>Computer Vision</span>
+					<span>Transfer Learning</span>
+					<span>Classification</span>
+				</div>
+			</section>
+
+			<section id="overview" class="grid reveal">
+				<article class="card">
+					<h2>Objective</h2>
+					<p>
+						Identify whether a person is wearing a mask correctly, wearing it
+						incorrectly, or not wearing one at all.
+					</p>
+				</article>
+				<article class="card">
+					<h2>Why It Matters</h2>
+					<p>
+						Automated monitoring can support health safety in public spaces,
+						hospitals, classrooms, and workplaces.
+					</p>
+				</article>
+				<article class="card">
+					<h2>Task Type</h2>
+					<p>
+						It is an image classification problem, often combined with face
+						detection for real-world scenarios.
+					</p>
+				</article>
+			</section>
+
+			<section id="pipeline" class="pipeline reveal">
+				<h2>Conceptual Pipeline</h2>
+				<div class="steps">
+					<div class="step">
+						<span>01</span>
+						<h3>Data Collection</h3>
+						<p>Gather labeled images: Mask, No Mask, Incorrect Mask.</p>
+					</div>
+					<div class="step">
+						<span>02</span>
+						<h3>Preprocessing</h3>
+						<p>Resize, normalize, and augment to improve generalization.</p>
+					</div>
+					<div class="step">
+						<span>03</span>
+						<h3>Modeling</h3>
+						<p>Use CNN or transfer learning backbone for feature extraction.</p>
+					</div>
+					<div class="step">
+						<span>04</span>
+						<h3>Inference</h3>
+						<p>Predict class probabilities and assign the highest confidence label.</p>
+					</div>
+				</div>
+			</section>
+
+			<section id="training" class="theory reveal">
+				<h2>Training Theory</h2>
+				<div class="theory-grid">
+					<article class="card">
+						<h3>Model Architecture</h3>
+						<p>
+							A common approach is MobileNetV2 or ResNet as a pretrained
+							backbone, followed by global pooling, dropout, and a dense output
+							layer.
+						</p>
+					</article>
+					<article class="card">
+						<h3>Loss and Optimization</h3>
+						<p>
+							Categorical cross-entropy is used for multi-class output. Adam is a
+							common optimizer because it converges quickly.
+						</p>
+					</article>
+					<article class="card">
+						<h3>Overfitting Control</h3>
+						<p>
+							Use augmentation, dropout, L2 regularization, and early stopping to
+							maintain strong validation performance.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="metrics" class="theory reveal">
+				<h2>Evaluation Metrics</h2>
+				<div class="theory-grid">
+					<article class="card">
+						<h3>Accuracy</h3>
+						<p>
+							Overall percentage of correctly classified samples across all
+							classes.
+						</p>
+					</article>
+					<article class="card">
+						<h3>Precision and Recall</h3>
+						<p>
+							Precision measures prediction quality; recall measures how many real
+							positives are found.
+						</p>
+					</article>
+					<article class="card">
+						<h3>Confusion Matrix</h3>
+						<p>
+							Shows class-wise errors, such as confusion between No Mask and
+							Incorrect Mask.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<section class="summary reveal">
+				<div class="card">
+					<h2>Conclusion</h2>
+					<p>
+						Face Mask Detection combines image preprocessing, deep feature
+						learning, and probability-based classification. The quality of data,
+						balanced labels, and proper validation strategy are the most important
+						factors for reliable performance.
+					</p>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<p>Face Mask Detection Theory | Deep Learning Static Web Page</p>
+			<a class="footer-link" href="#hero">Back to Top</a>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
